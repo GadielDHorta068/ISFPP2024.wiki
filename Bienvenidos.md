@@ -31,7 +31,9 @@ Carpeta con el contenido de Javadoc.
 Archivo .zip con todo el código fuente.
 Mapa de conexiones de los dispositivos (a ampliar con funciones adicionales en pruebas).
 Archivo ejecutable .jar con el programa.
-Repositorio en GitHub en construcción, incluyendo un archivo README.md y un enlace al archivo .jar descargable: [Descargar Aquí](https://github.com/usuario/repositorio/releases/latest)
+Repositorio en GitHub en construcción, incluyendo un archivo README.md y un enlace al archivo .jar descargable:
+
+ [Descargar Aquí](https://github.com/GadielDHorta068/ISFPP2024/releases)
 
 ## 3. Requerimientos del sistema
 Requerimientos funcionales
