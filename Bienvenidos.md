@@ -1,7 +1,7 @@
 # ISFPP 2024 - Documentación
-## 1. Introducción y objetivos
-Breve descripción del problema o sistema
-El objetivo del proyecto es desarrollar un sandbox funcional para la planificación y visualización de una red. La herramienta permitirá al usuario crear, editar y eliminar una variedad de componentes, como equipos, routers, cables, y ubicaciones.
+## 1. Introducción
+El presente trabajo tiene como objetivo desarrollar una aplicación que permita resolver problemas del mundo real, aplicando competencias y habilidades que serán esenciales en el ámbito profesional. El caso a resolver está orientado al diseño, análisis y desarrollo de un sistema que gestione equipos conectados en una red LAN (Local Area Network).
+El desarrollo del trabajo se realizará en equipo, utilizando herramientas de control de versiones como Git, y será supervisado por el cuerpo docente a lo largo del proceso.
 
 El usuario contará con herramientas para:
 
@@ -44,3 +44,44 @@ Requerimientos no funcionales
 Eficiencia en la carga de archivos: Optimización para evitar el consumo excesivo de recursos.
 Escalabilidad: La estructura del programa debe permitir un crecimiento eficiente conforme aumenten las funcionalidades y el volumen de datos.
 ## 4. Diagrama de clases
+
+
+
+## 5. Objetivos
+### Red de Computadoras
+Desarrollar un sistema para gestionar equipos conectados en una red LAN (Local Area Network).
+Este proyecto busca proporcionar una plataforma que permita registrar equipos, gestionar sus configuraciones y conexiones, y ofrecer herramientas para el análisis del estado de la red. Además, se pondrá énfasis en crear una interfaz gráfica adecuada tanto para administradores de red como para usuarios sin conocimientos técnicos, facilitando la identificación de problemas y su resolución de manera intuitiva.
+El sistema debe permitir registrar equipos, sus conexiones y configuraciones en la red. También debe permitir obtener información del estado actual de la red y ayudar a detectar y solucionar problemas en la misma.
+Inicialmente el sistema debe tener una interfaz adecuada para que el administrador de la red pueda cargar los equipos y sus conexiones.
+
+## 6. Clases externas usadas
+    • org.jgrapht
+    • org.apache.log4j
+    • javax.swing
+    • java.awt
+    • java.util.ResourceBundle
+    • com.mxgraph
+    • java.nio
+    • java.io
+
+## 7. Analisis de estructuras
+### Grafo
+Representacion: En una red LAN, los equipos y dispositivos (como computadoras, impresoras, routers, etc.) están conectados entre sí mediante enlaces o conexiones físicas o lógicas. En un grafo, los nodos pueden representar cada uno de estos equipos, mientras que las aristas o edges representan las conexiones entre ellos. Este enfoque es intuitivo y refleja de manera directa la naturaleza de la red.
+Implementacion: La clase Utils utiliza una estructura de grafo para modelar una red de equipos (hardware) y sus conexiones (cables, puertos).
+
+### Mapas
+la elección de HashMap para este programa se basa en la necesidad de un acceso rápido y eficiente a elementos únicos, lo que mejora significativamente la eficiencia del sistema al manejar equipos, ubicaciones y tipos de elementos.
+
+###Listas
+El uso de ArrayList en la clase Web para almacenar conexiones es una elección adecuada debido a su capacidad para gestionar dinámicamente el tamaño, su simplicidad en la implementación y su eficiencia en el acceso y la manipulación de elementos. Esto permite una gestión efectiva de las conexiones entre equipos en el contexto del sistema que se está desarrollando, es usado para clases que no tengan un atributo único para identificarlos.
+
+###Patrones
+* DAO (Data Access Object)
+Es un patrón de diseño que se utiliza para gestionar la interacción con la base de datos en una aplicación. Su principal función es separar y abstraer las operaciones de acceso y manipulación de datos de la lógica de negocio.
+Nuestro  DAO ofrece métodos para CRUD (crear, leer, actualizar, eliminar) que interactúan directamente con la base de datos o archivos de texto, lo que facilita el mantenimiento y pruebas de la aplicación, ya que centraliza el código de acceso a los datos.
+
+* Coordinador
+Clase encargado de coordinar y gestionar la interacción entre diferentes servicios, controladores y módulos en la aplicación. Actúa como un intermediario central, organizando el flujo de datos y las operaciones para garantizar que los componentes trabajen en armonía y sigan una secuencia lógica, especialmente en casos donde se necesita interaccion entre la capa de lógica y grafica.
+
+*Observador
+El patrón Observer establece una relación de suscripción entre objetos. En nuestro proyecto, se utiliza este patrón para notificar cambios en el estado de las listas/mapas de LAN a través del objeto subject, que actúa como el "sujeto" del patrón. Al final de los métodos, al invocar subject.refresh(), se notifica a todos los observadores registrados que ha ocurrido un cambio. Esto permite que los observadores se mantengan actualizados, asegurando que el sistema esté sincronizado y que los cambios sean reflejados en todos los componentes interesados.
