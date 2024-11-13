@@ -76,12 +76,15 @@ la elección de HashMap para este programa se basa en la necesidad de un acceso 
 El uso de ArrayList en la clase Web para almacenar conexiones es una elección adecuada debido a su capacidad para gestionar dinámicamente el tamaño, su simplicidad en la implementación y su eficiencia en el acceso y la manipulación de elementos. Esto permite una gestión efectiva de las conexiones entre equipos en el contexto del sistema que se está desarrollando, es usado para clases que no tengan un atributo único para identificarlos.
 
 ### Patrones
-* DAO (Data Access Object)
+* DAO (Data Access Object):
 Es un patrón de diseño que se utiliza para gestionar la interacción con la base de datos en una aplicación. Su principal función es separar y abstraer las operaciones de acceso y manipulación de datos de la lógica de negocio.
 Nuestro  DAO ofrece métodos para CRUD (crear, leer, actualizar, eliminar) que interactúan directamente con la base de datos o archivos de texto, lo que facilita el mantenimiento y pruebas de la aplicación, ya que centraliza el código de acceso a los datos.
 
-* Coordinador \n
+* Coordinador:  
 Clase encargado de coordinar y gestionar la interacción entre diferentes servicios, controladores y módulos en la aplicación. Actúa como un intermediario central, organizando el flujo de datos y las operaciones para garantizar que los componentes trabajen en armonía y sigan una secuencia lógica, especialmente en casos donde se necesita interaccion entre la capa de lógica y grafica.
 
-* Observador
+* Observador: 
 El patrón Observer establece una relación de suscripción entre objetos. En nuestro proyecto, se utiliza este patrón para notificar cambios en el estado de las listas/mapas de LAN a través del objeto subject, que actúa como el "sujeto" del patrón. Al final de los métodos, al invocar subject.refresh(), se notifica a todos los observadores registrados que ha ocurrido un cambio. Esto permite que los observadores se mantengan actualizados, asegurando que el sistema esté sincronizado y que los cambios sean reflejados en todos los componentes interesados.
+
+* Factory:
+El patrón Factory se utiliza para crear objetos sin especificar la clase exacta del objeto que se creará. En lugar de instanciar objetos directamente, este patrón define una interfaz o clase base para crear un objeto, pero permite que las subclases decidan qué clase instanciar.
