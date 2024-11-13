@@ -80,7 +80,7 @@ El uso de ArrayList en la clase Web para almacenar conexiones es una elección a
 Es un patrón de diseño que se utiliza para gestionar la interacción con la base de datos en una aplicación. Su principal función es separar y abstraer las operaciones de acceso y manipulación de datos de la lógica de negocio.
 Nuestro  DAO ofrece métodos para CRUD (crear, leer, actualizar, eliminar) que interactúan directamente con la base de datos o archivos de texto, lo que facilita el mantenimiento y pruebas de la aplicación, ya que centraliza el código de acceso a los datos.
 
-* Coordinador
+* Coordinador \n
 Clase encargado de coordinar y gestionar la interacción entre diferentes servicios, controladores y módulos en la aplicación. Actúa como un intermediario central, organizando el flujo de datos y las operaciones para garantizar que los componentes trabajen en armonía y sigan una secuencia lógica, especialmente en casos donde se necesita interaccion entre la capa de lógica y grafica.
 
 * Observador
