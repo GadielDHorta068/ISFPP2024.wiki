@@ -20,11 +20,13 @@ Al finalizar, se busca un programa funcional, liviano, atractivo, confiable y ú
   - Verificación del alcance de dispositivos.
 - **Panel de Detalles**: Visualización detallada de los atributos de cada dispositivo o ítem seleccionado.
 - **Soporte de Archivos CSV**: Cargar y guardar configuraciones personalizadas o avances en múltiples archivos CSV.
+- **Soporte de Base de datos**: Cargar y guardar configuraciones personalizadas o avances desde una conexion a una base de datos.
 
 ### Requerimientos Técnicos
 - **Compatibilidad**: Java 21 con soporte para ratón y teclado.
 - **Resolución Mínima de Pantalla**: 1024x768.
 - **Recursos**: Al menos 2 GB de RAM y 512 MB libres en disco.
+- **Internet**: Una conexion estable a internet para garantizar la carga y descarga de datos
 
 ### Entregables
 - Carpeta con Javadoc.
