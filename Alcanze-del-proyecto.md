@@ -80,15 +80,15 @@ El uso de ArrayList en la clase Web para almacenar conexiones es una elección a
 Uso de Hilos en la Clase CalculoGraph
 La clase CalculoGraph implementa un método para escanear direcciones IP en un rango determinado, utilizando hilos para ejecutar las tareas de verificación en paralelo. Esto permite realizar múltiples consultas de IP de forma simultánea, mejorando la eficiencia del proceso en comparación con una ejecución secuencial.
 
-Descripción del Proceso:
+> Descripción del Proceso:
 
-* Inicialización del Pool de Hilos: Utiliza un ExecutorService configurado con un pool de hilos de tamaño fijo. Esto permite que un conjunto controlado de hilos esté disponible para ejecutar las tareas, optimizando el uso de recursos y evitando la creación innecesaria de hilos adicionales.
+> * Inicialización del Pool de Hilos: Utiliza un ExecutorService configurado con un pool de hilos de tamaño fijo. Esto permite que un conjunto controlado de hilos esté disponible para ejecutar las tareas, optimizando el uso de recursos y evitando la creación innecesaria de hilos adicionales.
 
-* Asignación de Tareas a los Hilos: Cada dirección IP dentro del rango especificado se asigna a un hilo en el pool. Cada hilo ejecuta una tarea para verificar si la IP es accesible. Este enfoque concurrente permite que las verificaciones ocurran en paralelo, reduciendo significativamente el tiempo total necesario para procesar grandes rangos de IP.
+> * Asignación de Tareas a los Hilos: Cada dirección IP dentro del rango especificado se asigna a un hilo en el pool. Cada hilo ejecuta una tarea para verificar si la IP es accesible. Este enfoque concurrente permite que las verificaciones ocurran en paralelo, reduciendo significativamente el tiempo total necesario para procesar grandes rangos de IP.
 
-* Coordinación de Resultados: A medida que cada hilo completa su tarea, los resultados se recopilan y muestran en la interfaz gráfica de usuario, lo que incluye la actualización de una barra de progreso que indica el estado del escaneo en tiempo real.
+> * Coordinación de Resultados: A medida que cada hilo completa su tarea, los resultados se recopilan y muestran en la interfaz gráfica de usuario, lo que incluye la actualización de una barra de progreso que indica el estado del escaneo en tiempo real.
 
-* Finalización del Pool: Al completar el escaneo de todas las direcciones IP, el ExecutorService se apaga ordenadamente, liberando los recursos.
+> * Finalización del Pool: Al completar el escaneo de todas las direcciones IP, el ExecutorService se apaga ordenadamente, liberando los recursos.
 
 ### Patrones
 * DAO (Data Access Object):
@@ -96,7 +96,9 @@ Es un patrón de diseño que se utiliza para gestionar la interacción con la ba
 
 Nuestro  DAO ofrece métodos para CRUD (crear, leer, actualizar, eliminar) que interactúan directamente con la base de datos o archivos de texto, lo que facilita el mantenimiento y pruebas de la aplicación, ya que centraliza el código de acceso a los datos.
 
-Usos: Lan,CalculoGraph.
+> Usos: 
+> Lan
+> CalculoGraph.
 
 * Coordinador:  
 Clase encargado de coordinar y gestionar la interacción entre diferentes servicios, controladores y módulos en la aplicación. Actúa como un intermediario central, organizando el flujo de datos y las operaciones para garantizar que los componentes trabajen en armonía y sigan una secuencia lógica, especialmente en casos donde se necesita interaccion entre la capa de lógica y grafica.
@@ -126,7 +128,8 @@ Uso en las clases:
 * Observador: 
 El patrón Observer establece una relación de suscripción entre objetos. En nuestro proyecto, se utiliza este patrón para notificar cambios en el estado de las listas/mapas de LAN a través del objeto subject, que actúa como el "sujeto" del patrón. Al final de los métodos, al invocar subject.refresh(), se notifica a todos los observadores registrados que ha ocurrido un cambio. Esto permite que los observadores se mantengan actualizados, asegurando que el sistema esté sincronizado y que los cambios sean reflejados en todos los componentes interesados.
 
-Usos:CalculoGraph(aplicado en archivo de texto)
+> Usos: 
+> CalculoGraph(aplicado en archivo de texto)
 
 * Factory:
 El patrón Factory se utiliza para crear objetos sin especificar la clase exacta del objeto que se creará. En lugar de instanciar objetos directamente, este patrón define una interfaz o clase base para crear un objeto, pero permite que las subclases decidan qué clase instanciar.
