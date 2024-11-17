@@ -49,7 +49,10 @@ Al finalizar, se busca un programa funcional, liviano, atractivo, confiable y ú
 - **Escalabilidad**: Estructura para crecimiento eficiente.
 
 ## 4. Diagrama de Clases
-_(Se incluirá el diagrama correspondiente en esta sección)_
+
+En el siguiente link se encuentran todos los diagramas usados en el programa.
+(se recomienda abrir las imagenes en una nueva pestaña para una mejor visualizacion)
+[Diagrama de clases UML](https://github.com/GadielDHorta068/ISFPP2024/wiki/Diagramas-UML)
 
 ## 5. Objetivos
 
