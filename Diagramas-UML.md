@@ -16,9 +16,6 @@
 ## Diagrama de Logica
 ![logica drawio](https://github.com/user-attachments/assets/728c411a-1c5c-4f2b-8cd6-8c633c1cbbc4)
 
-## Diagrama de Modelo
-![modelo drawio](https://github.com/user-attachments/assets/1c11ceb7-b4d8-42da-a410-d237a97d833a)
-
 ## Diagrama de services
 ![services drawio](https://github.com/user-attachments/assets/3ef90560-4809-4e6e-a653-38161445638d)
 
