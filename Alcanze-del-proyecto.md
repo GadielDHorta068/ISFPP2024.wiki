@@ -132,5 +132,11 @@ La interfaz inicial permitirá que el administrador cargue equipos y conexiones.
 - **Usos**:  
   - `CalculoGraph` (aplicado en archivo de texto)
 
+###Singletone
+- **Descripción**:El patrón Singleton es un patrón de diseño creacional que asegura que una clase tenga una
+ única instancia y proporciona un punto de acceso global a ella. 
+- **Usos**: 
+-`bdfactory`
+
 ### Factory
 - **Descripción**: Permite la creación de objetos sin especificar su clase exacta. Define una interfaz para instanciar subclases según se necesite.
